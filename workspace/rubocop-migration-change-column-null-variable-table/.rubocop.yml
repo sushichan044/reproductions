@@ -1,0 +1,9 @@
+plugins:
+  - rubocop-migration
+
+AllCops:
+  NewCops: disable
+  SuggestExtensions: false
+
+Migration/ChangeColumnNull:
+  Enabled: true
