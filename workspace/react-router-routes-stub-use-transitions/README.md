@@ -4,9 +4,9 @@ Reproduction for: **`createRoutesStub` cannot enable `useTransitions`, so compon
 
 ## Versions
 
-- `react-router` 8.4.0
-- `react` / `react-dom` 19.3.0
-- `vitest` 4.1.11 in browser mode (`@vitest/browser-playwright` 4.1.11, `playwright` 1.63.0, headless Chromium) with `vitest-browser-react` 2.3.0
+- `react-router` 8.5.3 (`createRoutesStub` on `main` still renders `<RouterProvider router={...} />` without `useTransitions`)
+- `react` / `react-dom` 19.3.1
+- `vitest` 4.1.12 in browser mode (`@vitest/browser-playwright` 4.1.12, `playwright` 1.65.2, headless Chromium) with `vitest-browser-react` 2.3.0
 
 ## How to reproduce
 
