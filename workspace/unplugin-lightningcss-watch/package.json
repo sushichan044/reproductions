@@ -1,0 +1,16 @@
+{
+  "name": "unplugin-lightningcss-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "repro": "node repro.ts"
+  },
+  "devDependencies": {
+    "@tsdown/css": "0.23.8",
+    "tsdown": "0.23.8",
+    "unplugin-lightningcss": "0.5.0"
+  }
+}

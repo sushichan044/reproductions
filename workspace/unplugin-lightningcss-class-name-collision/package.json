@@ -1,0 +1,14 @@
+{
+  "name": "unplugin-lightningcss-class-name-collision",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "devDependencies": {
+    "@tsdown/css": "0.23.8",
+    "tsdown": "0.23.8",
+    "unplugin-lightningcss": "0.5.0"
+  }
+}
