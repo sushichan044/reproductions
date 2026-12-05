@@ -3584,10 +3584,6 @@ snapshots:
     dependencies:
       format: 0.2.2
 
-  fdir@6.5.0(picomatch@4.0.4):
-    optionalDependencies:
-      picomatch: 4.0.4
-
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
       picomatch: 4.0.7
@@ -3923,14 +3919,14 @@ snapshots:
   http-proxy-agent@7.0.2:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.0
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
   https-proxy-agent@7.0.6:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.0
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -4310,7 +4306,7 @@ snapshots:
       proc-log: 6.1.0
       semver: 7.7.1
       tar: 7.5.24
-      tinyglobby: 0.2.13
+      tinyglobby: 0.2.17
       undici: 6.29.1
       which: 6.0.1
 
@@ -4513,7 +4509,7 @@ snapshots:
       '@types/yargs': 15.0.20
       chalk: 4.1.2
       cli-table: 0.3.11
-      debug: 4.4.0
+      debug: 4.4.3
       execa: 4.1.0
       mustache: 4.2.0
       shelljs: 0.8.5
@@ -4769,7 +4765,7 @@ snapshots:
   socks-proxy-agent@8.0.5:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.0
+      debug: 4.4.3
       socks: 2.8.11
     transitivePeerDependencies:
       - supports-color
@@ -4927,8 +4923,8 @@ snapshots:
 
   tinyglobby@0.2.13:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   tinyglobby@0.2.17:
     dependencies:
