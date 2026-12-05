@@ -1,0 +1,14 @@
+{
+  "name": "vivliostyle-page-counter-reset-across-documents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vivliostyle build",
+    "repro": "vivliostyle build && node repro.ts"
+  },
+  "devDependencies": {
+    "@vivliostyle/cli": "11.6.0",
+    "mupdf": "1.28.6"
+  }
+}

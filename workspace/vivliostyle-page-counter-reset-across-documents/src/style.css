@@ -1,0 +1,9 @@
+@page {
+  size: A5;
+  @bottom-center {
+    content: "Page " counter(page);
+  }
+}
+a::after {
+  content: " (page " target-counter(attr(href url), page) ")";
+}
