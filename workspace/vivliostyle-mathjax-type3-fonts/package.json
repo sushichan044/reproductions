@@ -1,0 +1,14 @@
+{
+  "name": "vivliostyle-mathjax-type3-fonts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vivliostyle build index.html -o dist/output.pdf",
+    "repro": "pnpm run build && node repro.ts"
+  },
+  "devDependencies": {
+    "@vivliostyle/cli": "11.6.1",
+    "mupdf": "1.28.6"
+  }
+}
