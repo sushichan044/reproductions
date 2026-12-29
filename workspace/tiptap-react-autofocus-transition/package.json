@@ -1,0 +1,30 @@
+{
+  "name": "tiptap-react-autofocus-transition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "repro": "node repro.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@tiptap/core": "3.35.3",
+    "@tiptap/extension-document": "3.35.3",
+    "@tiptap/extension-paragraph": "3.35.3",
+    "@tiptap/extension-text": "3.35.3",
+    "@tiptap/pm": "3.35.3",
+    "@tiptap/react": "3.35.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@virtual-live-lab/tsconfig": "catalog:",
+    "playwright": "1.65.2",
+    "typescript": "catalog:",
+    "vite": "8.4.6"
+  }
+}
